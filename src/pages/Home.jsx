@@ -382,6 +382,7 @@ function Footer() {
               onMouseLeave={e => e.currentTarget.style.color = 'rgba(245,240,232,0.5)'}
             >{label}</Link>
           ))}
+          <a href="/questions" style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: 13, color: 'rgba(245,240,232,0.5)', textDecoration: 'none' }}>FAQ</a>
         </div>
         <p style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: 12, color: 'rgba(245,240,232,0.3)' }}>
           © {new Date().getFullYear()} Tahoe Tree Titans. All rights reserved.

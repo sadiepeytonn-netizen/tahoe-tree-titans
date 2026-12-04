@@ -1,5 +1,20 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/questions",
+      "destination": "https://reviewsend-server-production.up.railway.app/site/a93aec4b-dd67-4241-be48-cde7a8ecf1fa/faq"
+    },
+    {
+      "source": "/questions/",
+      "destination": "https://reviewsend-server-production.up.railway.app/site/a93aec4b-dd67-4241-be48-cde7a8ecf1fa/faq"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "https://reviewsend-server-production.up.railway.app/site/a93aec4b-dd67-4241-be48-cde7a8ecf1fa/llms.txt"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
